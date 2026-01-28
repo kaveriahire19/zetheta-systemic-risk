@@ -1,0 +1,10 @@
+{
+  "today": 72,
+  "history": [
+    { "day": "Mon", "value": 40 },
+    { "day": "Tue", "value": 55 },
+    { "day": "Wed", "value": 65 },
+    { "day": "Thu", "value": 70 },
+    { "day": "Fri", "value": 72 }
+  ]
+}
