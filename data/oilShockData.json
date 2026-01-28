@@ -1,0 +1,11 @@
+{
+  "oilPriceBefore": 80,
+  "oilPriceAfter": 110,
+  "inflationImpact": 6,
+  "sectors": [
+    { "name": "Energy", "impact": 12 },
+    { "name": "Airlines", "impact": -10 },
+    { "name": "IT", "impact": 2 },
+    { "name": "FMCG", "impact": -3 }
+  ]
+}
